@@ -1,7 +1,9 @@
-# Mapping Between OWC Context and QGIS Elements
+# Mapping Between OWC Context Properties and QGIS Properties
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Project Properties
+
+| OWS Property      | QGIS element  |
+| ------------- |:-------------:| 
+| Title      | Project Properties-> General-> General Settings-> Project Title; Project Properties-> OWS Server-> Service Capabilities->  Title;  | 
+| Author.Name      | centered      | 
+| zebra stripes | are neat      | 
