@@ -3,9 +3,9 @@
 * Load Style(s)
 * Zoom to bbox
 * Fill metadata from OWC Context table
-
-# Mapping Between OWC Context Properties and QGIS Properties
-## Project Properties
+QGIS metadata is created, based on a mapping between the properties on OWC context and the project and layer properties. As this mapping is not 1:1, there is no round trip: i.e., **exporting back to gpkg would not include all the OWC attributes present in the original gpkg**.
+## Mapping Between OWC Context Properties and QGIS Properties
+### Project Properties
 | OWC Property      | QGIS element  |
 | ------------- |:-------------:| 
 | Title      | Project Properties-> General-> General Settings-> Project Title; Project Properties-> OWS Server-> Service Capabilities->  Title  | 
@@ -14,7 +14,7 @@
 | Rights      | Project Properties-> OWS Server-> Service Capabilities-> Access Constraints      | 
 | Where | Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent      | 
 
-## Layer Properties
+### Layer Properties
 | OWC Property      | QGIS element  |
 | ------------- |:-------------:| 
 | Title      | Layer Properties-> General-> Layer Name; Layer Properties-> Metadata-> Description->  Title  | 
