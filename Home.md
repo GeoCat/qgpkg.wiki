@@ -1,6 +1,6 @@
 # Workflow for Reading a Project from a gpkg
 * Load Layer(s)
-* Load Style(s)
+* Load and apply Style(s)
 * Zoom to bbox
 * Enable OWS Server Service Capability
 * Fill metadata from OWC Context table
