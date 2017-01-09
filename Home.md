@@ -2,6 +2,7 @@
 * Load Layer(s)
 * Load Style(s)
 * Zoom to bbox
+* Enable OWS Server Service Capability
 * Fill metadata from OWC Context table
 
 QGIS metadata is created, based on a mapping between the properties on OWC context and the project and layer properties, depicted bellow. As this mapping is not 1:1, there is no round trip: i.e., **exporting back to gpkg would not include all the OWC attributes present in the original gpkg**.
