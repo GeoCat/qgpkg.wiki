@@ -9,11 +9,11 @@
 | Rights      | Project Properties-> OWS Server-> Service Capabilities-> Access Constraints      | 
 | Where | Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent      | 
 
-## Layer Property
+## Layer Properties
 | OWC Property      | QGIS element  |
 | ------------- |:-------------:| 
 | Title      | Layer Properties-> General-> Layer Name; Layer Properties-> Metadata-> Description->  Title  | 
 | Abstract      | Layer Properties-> Metadata-> Description->  Abstract      | 
-| Author.Email | Project Properties-> OWS Server-> Service Capabilities-> Email      | 
-| Rights      | Project Properties-> OWS Server-> Service Capabilities-> Access Constraints      | 
-| Where | Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent      | 
+| Author.Name | Layer Properties-> Metadata-> Attribution -> Title      | 
+| Scale.Min      | Layer Properties-> General -> Scale Dependent Visibility-> Minimum      | 
+| category.term | Layer Properties-> Metadata-> Description -> Keyword List       | 
