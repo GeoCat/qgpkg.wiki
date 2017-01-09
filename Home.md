@@ -3,7 +3,9 @@
 * Load Style(s)
 * Zoom to bbox
 * Fill metadata from OWC Context table
-QGIS metadata is created, based on a mapping between the properties on OWC context and the project and layer properties. As this mapping is not 1:1, there is no round trip: i.e., **exporting back to gpkg would not include all the OWC attributes present in the original gpkg**.
+
+QGIS metadata is created, based on a mapping between the properties on OWC context and the project and layer properties, depicted bellow. As this mapping is not 1:1, there is no round trip: i.e., **exporting back to gpkg would not include all the OWC attributes present in the original gpkg**.
+
 ## Mapping Between OWC Context Properties and QGIS Properties
 ### Project Properties
 | OWC Property      | QGIS element  |
