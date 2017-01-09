@@ -5,5 +5,5 @@
 | OWS Property      | QGIS element  |
 | ------------- |:-------------:| 
 | Title      | Project Properties-> General-> General Settings-> Project Title; Project Properties-> OWS Server-> Service Capabilities->  Title;  | 
-| Author.Name      | centered      | 
-| zebra stripes | are neat      | 
+| Author.Name      | Project Properties-> OWS Server-> Service Capabilities-> Person      | 
+| Author.Email | Project Properties-> OWS Server-> Service Capabilities-> Email      | 
