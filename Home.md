@@ -1,5 +1,10 @@
-# Mapping Between OWC Context Properties and QGIS Properties
+# Workflow for Reading a Project from a gpkg
+* Load Layer(s)
+* Load Style(s)
+* Zoom to bbox
+* Fill metadata from OWC Context table
 
+# Mapping Between OWC Context Properties and QGIS Properties
 ## Project Properties
 | OWC Property      | QGIS element  |
 | ------------- |:-------------:| 
