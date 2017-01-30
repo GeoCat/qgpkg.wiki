@@ -1,10 +1,10 @@
 # Workflow for Reading a Project from a gpkg
-1. Create new project.
+1. Create new project: done
 2. Load Layer(s): done
 3. Load and apply Style(s): done
-4. Zoom to bbox
-5. ~~Enable OWS Server Service Capability~~
+4. ~~Enable OWS Server Service Capability~~
 5. Fill metadata from OWC Context table
+6. Zoom to bbox
 
 QGIS metadata is created, based on a mapping between the properties on OWC context and the project and layer properties, depicted bellow. As this mapping is not 1:1, there is no round trip: i.e., **exporting back to gpkg would not include all the OWC attributes present in the original gpkg**.
 
