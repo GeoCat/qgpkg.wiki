@@ -27,4 +27,5 @@ Note: For the time being we are not filling any properties related to the OWS se
 | Abstract      | Layer Properties-> Metadata-> Description->  Abstract      | 
 | Author.Name | Layer Properties-> Metadata-> Attribution -> Title      | 
 | Scale.Min      | Layer Properties-> General -> Scale Dependent Visibility-> Minimum      | 
+| Scale.Max      | Layer Properties-> General -> Scale Dependent Visibility-> Maximum      | 
 | category.term | Layer Properties-> Metadata-> Description -> Keyword List       | 
