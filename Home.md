@@ -12,10 +12,12 @@ QGIS metadata is created, based on a mapping between the properties on OWC conte
 | OWC Property      | QGIS element  |
 | ------------- |:-------------:| 
 | Title      | Project Properties-> General-> General Settings-> Project Title; ~~Project Properties-> OWS Server-> Service Capabilities->  Title~~  | 
-| Author.Name      | Project Properties-> OWS Server-> Service Capabilities-> Person      | 
-| Author.Email | Project Properties-> OWS Server-> Service Capabilities-> Email      | 
-| Rights      | Project Properties-> OWS Server-> Service Capabilities-> Access Constraints      | 
-| Where | Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent      | 
+| Author.Name      | ~~Project Properties-> OWS Server-> Service Capabilities-> Person~~      | 
+| Author.Email | ~~Project Properties-> OWS Server-> Service Capabilities-> Email~~      | 
+| Rights      | ~~Project Properties-> OWS Server-> Service Capabilities-> Access Constraints~~      | 
+| Where | ~~Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent~~      | 
+
+For the time being we are not filling any properties related to the OWS server.
 
 ### Layer Properties
 | OWC Property      | QGIS element  |
