@@ -18,7 +18,7 @@ QGIS metadata is created, based on a mapping between the properties on OWC conte
 | Rights      | ~~Project Properties-> OWS Server-> Service Capabilities-> Access Constraints~~      | 
 | Where | ~~Project Properties-> OWS Server-> Service Capabilities-> WMS capabilities -> Advertised Extent~~      | 
 
-Note: For the time being we are not filling any properties related to the OWS server, which only make sense if the server is enabled. In the future we may detect if the server is enabled, **and in that case**, fill the capabilities metadata from OWC.
+_Note: For the time being we are not filling any properties related to the OWS server, which only make sense if the server is enabled. In the future we may detect if the server is enabled, **and in that case**, fill the capabilities metadata from OWC._
 
 ### Layer Properties
 | OWC Property      | QGIS element  |
