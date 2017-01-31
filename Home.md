@@ -32,4 +32,4 @@ _Note: For the time being we are not filling any properties related to the OWS s
 
 ![Screenshot of Project Properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_project_properties.png)
 
-![Screenshot of General Layer Properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_layer_properties2.png)
+![Screenshot of Metadata Layer Properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_layer_properties2.png)
