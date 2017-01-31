@@ -30,4 +30,6 @@ _Note: For the time being we are not filling any properties related to the OWS s
 | Scale.Max      | Layer Properties-> General -> Scale Dependent Visibility-> Maximum      | 
 | category.term | Layer Properties-> Metadata-> Description -> Keyword List       | 
 
-![Screenshot of project properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_project_properties.png)
+![Screenshot of Project Properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_project_properties.png)
+
+![Screenshot of General Layer Properties](https://raw.githubusercontent.com/GeoCat/qgpkg/ows-spec/screenshot_layer_properties2.png)
